@@ -6,6 +6,6 @@
 
 [Diesel & Gas Turbine Worldwide](https://www.dieselgasturbine.com/news/open-source-software-available-for-rail-decarbonization/8030789.article?utm_source=newsletter&utm_medium=email&utm_campaign=diesel-gas-turbine-worldwide-news-10th-august-2023)
 
-[Railtec](https://www.railtech.com/innovation/2023/08/11/swri-debuts-world-first-rail-decarbonization-platform/?gdpr=accept)
+[RAILTECH.com](https://www.railtech.com/innovation/2023/08/11/swri-debuts-world-first-rail-decarbonization-platform/?gdpr=accept)
 
 [NREL Podcast](https://www.buzzsprout.com/2202535?client_source=large_player&iframe=true&referrer=https://www.buzzsprout.com/2202535.js?container_id=buzzsprout-large-player&player=large#)
