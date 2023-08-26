@@ -9,3 +9,5 @@
 [RAILTECH.com](https://www.railtech.com/innovation/2023/08/11/swri-debuts-world-first-rail-decarbonization-platform/?gdpr=accept)
 
 [NREL Podcast](https://www.buzzsprout.com/2202535?client_source=large_player&iframe=true&referrer=https://www.buzzsprout.com/2202535.js?container_id=buzzsprout-large-player&player=large#)
+
+[Electric and Hybrid Rail](https://www.electricandhybridrail.com/content/news/world-s-first-open-source-software-for-exploring-rail-decarbonization-is-launched)
