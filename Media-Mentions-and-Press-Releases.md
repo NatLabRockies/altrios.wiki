@@ -24,4 +24,12 @@
 
 * [SwRI helps create open-source software to assist rail industry decarbonization efforts ](https://bioengineer.org/swri-helps-create-open-source-software-to-assist-rail-industry-decarbonization-efforts/) | Bioengineer.org
 
+* [New Altrios Software from SwRI Supports Rail Industry’s Shift Towards Sustainability ](https://www.opensourceforu.com/2023/08/new-altrios-software-from-swri-supports-rail-industrys-shift-towards-sustainability/) | Open Source For You
+
+* [SwRI helps create open-source software to assist rail industry decarbonization efforts](https://www.eurekalert.org/news-releases/997815) | Eurek!Alert
+
 # Magazines
+
+* [NREL Releases Open-Source ALTRIOS Decarbonization Modeling Software](https://www.railwayage.com/mechanical/locomotives/nrel-releases-open-source-altrios-decarbonization-modeling-software/) | Railway Age
+
+* [US team delivers open-source rail freight decarbonisation tool](https://www.theengineer.co.uk/content/news/us-team-delivers-open-source-rail-freight-decarbonisation-tool) | The Engineer
