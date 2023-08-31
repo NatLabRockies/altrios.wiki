@@ -6,4 +6,6 @@
 
 # National and International Coverage
 
+* [World’s first open-source software for exploring rail decarbonization is launched] (https://www.electricandhybridrail.com/content/news/world-s-first-open-source-software-for-exploring-rail-decarbonization-is-launched) | Electric and Hybrid Rail Technology
+
 # Magazines
