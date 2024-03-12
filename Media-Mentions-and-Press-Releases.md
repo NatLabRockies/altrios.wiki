@@ -4,6 +4,8 @@
 
 * [SwRI helps create open-source software to assist rail industry decarbonization efforts](https://www.swri.org/press-release/swri-helps-create-open-source-software-assist-rail-industry-decarbonization-efforts) | Southwest Research Institute
 
+* [NREL’s Rail Optimization Software Is Putting Freight Electrification on the Fast Track](https://www.nrel.gov/news/program/2024/nrels-rail-optimization-software-is-putting-freight-electrification-on-the-fast-track.html) | National Renewable Energy Laboratory
+
 # National and International Coverage
 
 * [A Clean Locomotive Revolution, Renewable Deployment Setback Ordinances, and Using Water to Cool Supercomputers](https://transformingenergy.buzzsprout.com/2202535/13443820-a-clean-locomotive-revolution-renewable-deployment-setback-ordinances-and-using-water-to-cool-supercomputers) | Transforming Energy: The NREL Podcast
@@ -29,6 +31,8 @@
 * [New Altrios Software from SwRI Supports Rail Industry’s Shift Towards Sustainability ](https://www.opensourceforu.com/2023/08/new-altrios-software-from-swri-supports-rail-industrys-shift-towards-sustainability/) | Open Source For You
 
 * [SwRI helps create open-source software to assist rail industry decarbonization efforts](https://www.eurekalert.org/news-releases/997815) | Eurek!Alert
+
+* [NREL’s Rail Optimization Software Is Putting Freight Electrification on the Fast Track](https://cleantechnica.com/2024/03/11/nrels-rail-optimization-software-is-putting-freight-electrification-on-the-fast-track/) | CleanTechnica
 
 # Magazines
 
